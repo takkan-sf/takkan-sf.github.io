@@ -1,2 +1,2 @@
-# -takkan-sf.github.io
+# takkan-sf.github.io
 テスラAPI用
